@@ -6,5 +6,5 @@ Esta desarrollado en C# usando principios SOLID
 **Contenido de esta documentación:**
 1. [Análisis del problema](https://github.com/Bastian-TP/G-mez_Quintero_Rocha_TP_P2/wiki/_new)
 2. [Requerimientos](https://github.com/Bastian-TP/G-mez_Quintero_Rocha_TP_P2/wiki/_new)
-3. [Modelado URL]()
+3. [Modelado URL](https://github.com/Bastian-TP/G-mez_Quintero_Rocha_TP_P2/wiki/_new)
 4. [Diseño de subsistemas]()
